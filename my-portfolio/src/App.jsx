@@ -1,8 +1,8 @@
 import './App.css';
 
-import Home from './components/Home';
-import ScrollToTop from './components/ScrollToTop'; 
-import IntroEditor from './components/IntroEditor';
+import Home from './Components/Home';
+import ScrollToTop from './Components/ScrollToTop'; 
+import IntroEditor from './Components/IntroEditor';
 
 function App() {
   return (
